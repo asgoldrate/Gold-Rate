@@ -230,7 +230,8 @@
         document.getElementById("ounceUSD").innerText = ounceUSD.toFixed(2);
 
         // Calculations (unchanged)
-        const gold24gm = (ounceUSD * 1.4485 + 15) / 116.64;
+        
+        const gold24gm = ((ounceUSD - 28) * 1.4485 + 15) / 116.64;
         const gold22gm = gold24gm * 0.921;
         const gold21gm = gold24gm * 0.880;
         const gold18gm = gold24gm * 0.755;
